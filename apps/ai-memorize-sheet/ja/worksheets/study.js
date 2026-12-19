@@ -1,0 +1,3 @@
+const btns=[...document.querySelectorAll('.toggle')];
+function show(b,state){b.setAttribute('aria-expanded',state);b.firstElementChild.hidden=state;b.lastElementChild.hidden=!state;b.setAttribute('aria-label', '第'+(btns.indexOf(b)+1)+'問 '+(state?b.lastElementChild.textContent+' を隠す':'答えを見る'));document.querySelector('#counter').textContent='表示 '+btns.filter(x=>x.firstElementChild.hidden).length+' / '+btns.length;}
+if(btns.length){btns.forEach(b=>b.onclick=()=>show(b,!b.firstElementChild.hidden));document.querySelector('#all').onclick=()=>btns.forEach(b=>show(b,true));document.querySelector('#reset').onclick=()=>btns.forEach(b=>show(b,false));}
