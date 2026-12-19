@@ -3,3 +3,13 @@
 @media(max-width:600px){.grid{grid-template-columns:1fr;gap:11px}.lead,.topic{border-radius:16px}.lead{display:block}.lead p,.topic p{font-size:15px}.deck{display:none}.topic>div{max-width:none}.topic svg{width:53px;position:absolute;right:17px;top:8px}.topic h1{margin-top:19px}.tile{position:relative;padding:15px 12px 15px 94px;gap:6px}.tile svg{position:absolute;left:11px;top:calc(50% - 29px);width:72px}.tile h3{font-size:17px}.sheet{padding:0 14px}.row{gap:9px;align-items:baseline;flex-wrap:wrap}.prompt{font-size:17px}.toggle{margin-left:26px;width:calc(100% - 26px);min-height:45px;padding:8px}.bar{gap:8px}.bar nav{gap:10px}header .bar nav a:last-child{display:none}.box,details{padding:17px}.section{margin-top:26px}.actions{gap:8px}.actions a,.switch button{font-size:14px;padding:10px}.links{gap:6px}.pill{font-size:13px;padding:6px 12px}.app{gap:0}}
 table{width:100%;border-collapse:collapse;font-size:clamp(14px,2vw,16px)}td{border:1px solid #dce3e9;padding:7px}td:first-child{background:var(--ice);font-weight:bold}details ol{padding-left:22px}details li{margin:.35em 0}details li b{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 @media print{header,footer,nav,.actions,.section .switch,.app,details,.grid,#counter{display:none}body{background:white}main{width:100%}.sheet{padding:0 10px;margin-top:10px}.row{break-inside:avoid;padding:8px 0}.topic{padding:0 0 5px}.topic svg{width:80px}.topic h1{font-size:22px}.prompt,.toggle{font-size:14px}.toggle[aria-expanded=false]{color:transparent;background:white}.section{margin:12px 0}.section~p{display:none}}
+
+.coach{display:grid;grid-template-columns:1.35fr 1fr;align-items:start;gap:clamp(18px,3vw,36px);padding:clamp(16px,3vw,32px);background:#fff;border:1px solid #dbe3e7;border-radius:18px;margin:22px 0;overflow-wrap:anywhere}
+.coach h2{font-size:clamp(19px,2.6vw,24px);text-wrap:pretty;margin-top:6px}
+.coach p{margin-top:10px}.coach .trial{padding:18px 22px;background:var(--ice);border-radius:14px}
+.coach .trial a{display:inline-block;font-weight:700;color:var(--ink);margin-top:14px;font-size:15px}
+.coach details{border:0;border-top:1px solid #18324a38;background:none;border-radius:0;margin:12px 0 0;padding:10px 0 0;color:#18324a}
+.coach summary{font-size:15px;color:var(--ink)}.coach .further,.source p{font-size:14px}
+.jump{display:inline-flex;align-items:center;min-height:44px;font-weight:bold;color:var(--ink);font-size:15px}.topic p{max-width:44em}
+@media(max-width:740px){.coach{grid-template-columns:1fr;gap:14px}.coach .trial{padding:15px}.coach p{font-size:15px}}
+@media print{.coach,.jump{display:none}}
